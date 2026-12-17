@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>春在农大 · 青岛农业大学城阳校区</title>
+<style>
+:root{--ink:#183c32;--cream:#f7f5ed;--stroke:#c8cfbf;--muted:#66766b;--gold:#bd583f}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font:15px/1.66 "Microsoft YaHei",sans-serif;margin:0}
+a{color:inherit;text-decoration-color:#809580;text-underline-offset:5px}
+main{max-width:1500px;width:93%;margin:auto}
+header,nav,.pairlabels,.pager,.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--stroke);font-size:14px;letter-spacing:1px}
+header span{font-size:12px;letter-spacing:3px}
+h1,h2{font-family:Georgia,"Songti SC","SimSun",serif;margin:0;font-weight:600;line-height:1.23}
+h1{font-size:clamp(36px,5vw,80px);letter-spacing:.03em}
+h2{font-size:clamp(26px,2.8vw,46px)}
+p{color:#52645a;max-width:54em;margin:12px 0}
+small,.number{color:var(--muted);letter-spacing:.115em;font-size:12px}
+.number{color:var(--gold);font:600 12px/1.5 Georgia,serif;letter-spacing:.15em;display:block;margin-bottom:12px}
+button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+nav{gap:8px;margin:20px 0 26px}
+nav button,.pager button{border:1px solid var(--stroke);padding:7px 18px;border-radius:24px;font-size:14px}
+nav button.active,.pager button:hover,nav button:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;gap:3.4vw;align-items:center;padding:32px 0 30px}
+.hero img{display:block;width:100%;height:clamp(330px,38vw,500px);object-fit:cover}
+.hero .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}
+.hero .tiles img{height:clamp(163px,18.8vw,248px)}
+.hero p{max-width:34em}
+.hero div:first-child{padding-left:2vw}
+section{border-top:1px solid var(--stroke);padding:30px 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 14px}
+.grid img{width:100%;display:block;aspect-ratio:1;object-fit:cover;transition:filter .2s}
+.grid button:hover img,.tiles button:hover{filter:brightness(1.08)}
+.grid .ttl{font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:10px 0 0}
+.grid small{font-weight:400}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.pair a{display:block}
+.pair img{background:#172820;width:100%;height:clamp(235px,37vw,495px);object-fit:contain;display:block}
+.pair .pairlabels{justify-content:space-between;padding:8px 0;font-weight:600}
+.pager{margin-top:18px;gap:6px}
+.pager button.active{border-color:var(--ink);background:#dde4d9}
+.pager button{font-size:13px;padding:5px 13px}
+#notes{font-size:15px;min-height:3.5em}
+footer{padding:18px 0 42px;color:#607166;border-top:1px solid var(--stroke);font-size:13px}
+dialog{border:0;background:#101e18;color:white;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0}
+dialog img{display:block;max-width:98vw;max-height:calc(99dvh - 100px);object-fit:contain;margin:0 auto}
+dialog .legend{justify-content:center;gap:24px;margin:14px auto}
+.legend button{padding:5px 11px;border:1px solid #9bada382;border-radius:19px}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{display:block}.hero .tiles{margin-top:22px}.grid{grid-template-columns:repeat(2,1fr);gap:14px 7px}.pair{grid-template-columns:1fr;gap:8px}.pair img{height:auto;max-height:70vh}.grid .ttl{font-size:13px;display:block}.ttl small{display:block;font-size:10px}header{gap:2px}.hero .tiles img{height:44vw}dialog .legend{gap:5px;font-size:13px}nav button{padding:5px 12px}dialog[open]{display:flex;flex-direction:column;justify-content:center}.pairlabels{gap:8px}}
+.atlas .map{position:relative;margin-top:10px}
+.atlas .map img{width:100%;height:auto}
+.map button{position:absolute;transform:translate(-50%,-50%);color:#fff;text-align:center;background:#163e34;border:1px solid white;border-radius:50%;width:clamp(22px,2.3vw,32px);height:clamp(22px,2.3vw,32px);line-height:1;font-size:12px;box-shadow:0 2px 6px #0003}
+.map button:hover,.map button:focus-visible{background:#ac523b;z-index:5}
+.map button:hover::after,.map button:focus-visible::after{content:attr(aria-label);position:absolute;padding:6px 9px;background:#fffef5;color:#143d31;top:102%;left:30%;white-space:nowrap;border-radius:3px}
+</style>
+<main>
+<header><b>青岛农业大学  ·  城阳校区</b><span>QINGDAO AGRICULTURAL UNIVERSITY</span><a href="#compare">实拍与模型对照 ↓</a></header>
+<div class="hero">
+ <div><span class="number">CHENGYANG &nbsp; / &nbsp; SPRING &nbsp; · &nbsp; 21 VIEWS</span>
+ <h1>春在农大</h1><p><strong>艺术效果图</strong>　花带、水鸟与部分建筑外观为推演。<a href="六图核对.html">六张图的实景依据</a>　<a href="青农大-轻量浏览.html">轻量三维</a></p>
+ <p>沿西苑路穿过公寓庭院，转到东苑看虹子湖畔的石桥、花木和教学楼。以下 21 张图都由同一份 Blender 工程渲染，图号对应时间轴帧号。</p>
+ <p><a href="#views">浏览两苑</a>　<a href="#plan">地图选景</a>　<a href="#compare">对照公开资料</a>　<a href="精度说明.md">精度说明</a></p>
+ <small>BLENDER 4.5 LTS　/　CYCLES　/　1280 × 1280</small></div>
+ <div id="hero" class="tiles"></div>
+</div>
+<section id="views"><h2>东苑与西苑</h2><nav id="filters"></nav><div class="grid" id="grid"></div></section>
+<section id="plan">
+ <span class="number">CAMPUS MAP　/　导航</span>
+ <h2>按地点看校园</h2>
+ <p>选择地图上的数字查看对应机位的成图。两苑总图为斜俯视，西苑图为北朝上。标记表示画面主体的大致位置。</p>
+ <div class="pair atlas">
+ <div><b>城阳校区</b><div class="map" id="allmap"><img alt="两苑总图" src="spring/28.jpg"></div></div>
+ <div><b>西苑</b><div class="map" id="westmap"><img alt="西苑总图" src="spring/27.jpg"></div></div>
+ </div>
+</section>
+<section id="compare">
+ <span class="number">REFERENCE &nbsp; / &nbsp; RECONSTRUCTION</span>
+ <h2>从公开资料看复原程度</h2>
+ <p>点选地点并排查看。实拍与渲染取景相近，拍摄时间、焦距和视点有差异。点击图片可打开原图。</p>
+ <div class="pager" id="sites"></div><div class="pair">
+ <div><div class="pairlabels"><span id="left"></span><small><a id="origin" target="_blank" rel="noopener">原始来源 ↗</a></small></div><a id="photoL" target="_blank"><img id="photo" alt="公开资料"></a></div>
+ <div><div class="pairlabels"><span>Blender 渲染</span><small id="right"></small></div><a id="modelL" target="_blank"><img id="model" alt="三维模型"></a></div>
+ </div>
+ <p id="notes"></p>
+</section>
+<section id="scale"><h2>读图与精度</h2>
+ <p>使用公开地图、校方照片和影像建模。16 处同源影像对照点的平面差为 2.0 至 16.1 米，中位数 5.4 米。这个范围只覆盖所选样本。楼高、桥跨及立面尺寸未实测，花木、黑天鹅、远山与校外住宅为艺术配景。</p>
+ <p>西苑保留校方平面图里的三组公寓、餐厅、文体中心与下沉广场。影像显示文体中心一带的形态有差异，西苑外墙和入口按校内建筑风格推演，不能据此判断当下实景。</p>
+ <p>在本机请使用同目录的「打开青农大春日版」快捷方式。工程打开后是可编辑视图。将时间轴定位至图片的帧号，按 F12 即可重新渲染。</p>
+ <p><a href="README.md">工程说明</a>　<a href="影像对照.csv">16 个核对点</a>　<a href="建筑依据.csv">建筑依据</a>　<a href="refs/origins.json">照片来源</a></p></section>
+<footer>照片来自青岛农业大学官网与图书馆，仅供核对。地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Esri World Imagery · 植被 EZ Tree · 天空 Poly Haven</footer>
+</main>
+<dialog id="zoom"><div class="legend"><button id="prev">上一张</button><span id="cap"></span><button id="next">下一张</button><button id="close">关闭</button></div><img id="full" alt="渲染大图"></dialog>
+<script>
+const $=s=>document.querySelector('#'+s)
+const frames=[
+[12,'毓秀桥 · 水中月','湖畔'],[30,'西苑路 · 公寓楼下','西苑'],[21,'知音广场与怡心亭','湖畔'],
+[17,'西苑公寓与内院','西苑'],[25,'下沉广场','西苑'],[18,'西苑餐厅','西苑'],
+[19,'体育场 · 南看台','东苑'],[24,'教学楼组团','东苑'],[26,'东苑公寓与球场','东苑'],
+[20,'文经楼与美术馆','东苑'],[29,'虹子河 · 化学楼','东苑'],[22,'虹子湖北岸远眺','湖畔'],
+[14,'南门校名石','东苑'],[10,'图书馆 · 春日中轴','东苑'],[11,'海棠与主楼','东苑'],
+[13,'毓秀桥 · 柳岸','湖畔'],[15,'荷塘 · 双影','湖畔'],[16,'黑天鹅 · 涟漪','湖畔'],
+[23,'图书馆 · 立面核对','东苑'],[27,'西苑正北总图','西苑'],[28,'城阳校区全景','全景']]
+const img=n=>'spring/'+n+'.jpg'
+let list=frames,id=0
+function zoom(n){
+ id=list.findIndex(x=>x[0]===n)
+ if(id<0){list=frames;id=list.findIndex(x=>x[0]===n)}
+ const row=list[id];$('full').src=img(n);$('full').alt=row[1];$('cap').textContent='第 '+n+' 帧 · '+row[1]
+ if(!$('zoom').open)$('zoom').showModal()
+}
+function step(k){zoom(list[(id+k+list.length)%list.length][0])}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('close').onclick=()=>$('zoom').close()
+$('zoom').onclick=e=>{if(e.target===$('zoom'))$('zoom').close()}
+document.addEventListener('keydown',e=>{if($('zoom').open&&e.key.startsWith('Arrow')){e.preventDefault();step(['ArrowRight','ArrowDown'].includes(e.key)?1:-1)}})
+function tile(row,caption){
+ let [n,t,g]=row,b=document.createElement('button')
+ b.innerHTML='<img alt="'+t+'" src="'+img(n)+'">'+(caption?'<div class="ttl">'+t+'<small>'+g+'　'+n+'</small></div>':'')
+ b.onclick=()=>zoom(n);return b
+}
+for(const n of [12,17,10,19])$('hero').append(tile(frames.find(x=>x[0]===n),false))
+for(const g of ['全部','东苑','西苑','湖畔','全景']){
+ let b=document.createElement('button');b.textContent=g;b.onclick=()=>{
+  list=frames.filter(x=>g==='全部'||x[2]===g||(g==='东苑'&&x[2]==='湖畔')||(g==='全景'&&x[0]===27))
+  for(let e of $('filters').children)e.classList.toggle('active',e===b)
+  $('grid').replaceChildren(...list.map(x=>tile(x,true)))
+ };$('filters').append(b)
+}
+$('filters').firstChild.click()
+const base='https://www.qau.edu.cn/content/xiaoyuanfengg/'
+const scenes=base+'4474277cc06c4458a1528c57af8a6a0e',drone=base+'85364a052b46436a96ef9097a5915af6',florals=base+'a59de4a87a0843a68023ace735a46ef4'
+const pairs=[
+ ['体育场','scenes1',19,scenes,'西侧有顶棚，东侧为露天坐席，南侧有双柱入口。模型保留了这三处特征。跑道曲线、看台席位和北侧墙面为近似重建。'],
+ ['西苑楼位','west',27,'refs/west-url.txt','两图均为北朝上，影像为局部放大。左列三栋公寓的折形轮廓与模型相近。餐厅南侧的双体屋面与校图中的文体中心和下沉广场出入明显，模型沿用校图分区。','Esri 卫星影像'],
+ ['西苑分区','../../research/campus',27,'https://www.qau.edu.cn/channel/xiaoyuanditu','校图左侧是西苑，东苑和西苑各有自己的图示比例。公寓之间的五片小场地和三片篮球场按校图排布。餐厅、公寓的立面与树位仍为示意。','学校平面图'],
+ ['知音广场','drone6',21,drone,'环形铺装、花池、半环花架和四角亭按航拍推演。照片为秋季，模型取春季，叠石、树冠、步道和亭台尺寸为估算。','学校航拍'],
+ ['文经楼与美术馆','scenes9',20,scenes,'照片中的白墙、竖向格栅、深蓝玻璃转角和楼顶采光井作为外观依据。高侧窗位置和体量比例按照片估算。'],
+ ['化学楼','scenes13',29,scenes,'照片用于参考白色水平窗带、红色竖向构件和河岸。檐口、滨水植被和背面细部未实测。'],
+ ['教学区','drone2',24,drone,'从南侧可见主楼和东侧多翼教学楼。渲染从东南方向展示教学楼的天窗、连廊及庭院。绿化与航拍季节不同。','学校航拍'],
+ ['虹子湖','scenes8',22,scenes,'以塔楼、湖岸教学建筑和水面作为视线对照。实际岸线曲率、岸墙、树冠和反射随拍摄位置及季节变化。'],
+ ['石拱桥','spring3',12,florals,'参考圆形拱洞、石栏和水面倒影。照片是远景，渲染取近景。拱高、踏步和栏杆尺寸为估算。黑天鹅与睡莲属于艺术配景。'],
+ ['南门','scenes7',14,scenes,'校名石的位置和南北中轴参照学校照片。原照取高机位，模型从花坛附近取景，花坛曲线和树种未逐株复原。'],
+ ['图书馆','library-0',23,'https://lib.qau.edu.cn/content/gsgy/40489e78ce0e4c5cb172be87c7707231','主楼的双塔冠、窄窗、红砖窗带和裙楼入口按正面照片重建。塔冠顶取公开地图标高 70 米。台阶数量、挑檐厚度和玻璃反射仍有偏差。','图书馆实拍']]
+for(let r of pairs){
+ let [title,f,n,url,note,label]=r,b=document.createElement('button')
+ b.textContent=title;b.onclick=()=>{
+  for(let e of $('sites').children)e.classList.toggle('active',e===b)
+  $('photoL').href=$('photo').src=f.startsWith('../')?'../research/campus.jpg':'refs/'+f+'.jpg';$('photo').alt=title+'资料'
+  $('modelL').href=$('model').src=img(n);$('model').alt=title+'模型'
+  $('left').textContent=label||'学校实拍';$('origin').href=url;$('right').textContent=title+' · 第 '+n+' 帧';$('notes').textContent=note
+ };$('sites').append(b)
+}
+$('sites').firstChild.click()
+if(location.hash==='#compare'||location.hash==='#views')requestAnimationFrame(()=>$(location.hash.slice(1)).scrollIntoView())
+for(const [layer,pins] of [['allmap',[[19,838,811],[26,1110,710],[20,1241,1280],[29,465,1405],[24,1003,1277],[10,835,1230],[14,833,1510],[12,1060,1141],[21,1014,1006],[17,8,1080],[25,83,1150]]],['westmap',[[17,-9,1021],[18,81,1019],[25,83,1150],[30,36,1112]]]]){
+ for(const [n,x,z] of pins){
+  const west=layer==='westmap',b=document.createElement('button'),span=west?490:1610
+  b.textContent=n;b.setAttribute('aria-label',frames.find(r=>r[0]===n)[1])
+  b.style.left=(50+100*(x-(west?97:623))/span)+'%'
+  b.style.top=(50+100*(z-(west?1192:1045))*(west?1:.87)/span)+'%'
+  b.onclick=()=>{list=frames;zoom(n)}
+  $(layer).append(b)
+ }
+}
+</script></html>

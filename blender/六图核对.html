@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>春日版六张图的实景依据 · 青岛农业大学</title>
+<style>
+body{margin:0 auto;width:min(1130px,93%);font:16px/1.7 "Microsoft YaHei",sans-serif;background:#f6f6f0;color:#193b32}
+header{padding:20px 0}header a{float:right}a{color:inherit;text-underline-offset:4px}h1,h2{font-family:SimSun,serif;line-height:1.2;margin:14px 0}h1{font-size:clamp(26px,4vw,44px)}p{color:#4e625a}
+section{display:grid;grid-template-columns:23fr 43fr 34fr;gap:18px;align-items:center;padding:22px 0;border-top:1px solid #cbd2c6}
+section>*{min-width:0}img{display:block;width:100%;height:226px;object-fit:contain;background:#e7e9df}
+span,small{font-size:13px}small{color:#6a7369}span{color:#99401e}article{padding-right:30px}
+figure{margin:0}figcaption{font-size:13px;margin-bottom:8px}.empty{display:grid;place-content:center;height:226px;background:#e7e9df;color:#79564b}
+footer{padding:25px 0;border-top:1px solid #cbd2c6;font-size:14px}
+@media(max-width:850px){section{grid-template-columns:37fr 63fr;gap:9px}article{grid-column:span 2}img,.empty{height:24vw}.empty{font-size:13px}article{padding:0}header a{float:none;display:block}p{margin:6px 0}}
+</style><header><a href="青农大-轻量浏览.html">打开轻量三维 ↗</a><small>青岛农业大学　/　城阳校区</small><h1>春日版的六张图，哪里有实景依据？</h1>
+<p>按截图顺序排列。每组左侧为上一版 Blender 渲染，旁边为能查到的资料。点击图片查看原版。官网照片和模型的取景、季节及时间可能不同。</p></header>
+<main></main>
+<footer>参考 <a href="https://www.qau.edu.cn/channel/xiaoyuanditu">青农大校园地图</a>、<a href="https://www.qau.edu.cn/content/xiaoyuanfengg/a59de4a87a0843a68023ace735a46ef4">农大花语</a>、<a href="https://www.qau.edu.cn/content/xiaoyuanfengg/85364a052b46436a96ef9097a5915af6">航拍校园</a>、<a href="https://lib.qau.edu.cn/content/gsgy/40489e78ce0e4c5cb172be87c7707231">图书馆城阳馆内外景观</a>和 <a href="refs/west-url.txt">Esri 西苑影像</a>。资料仅供个人核对。</footer>
+<script>
+const items=[
+ [12,'毓秀桥','spring3','学校官网 · 虹子湖与石拱桥','有远景照片','校图把毓秀桥标在虹子湖东南侧。照片能看到石拱和倒影。原渲染的桥洞正对亭子、栏杆分段和满池荷叶都没核实。'],
+ [17,'西苑公寓','west','Esri · 西苑屋面影像','仅核对平面','影像左侧能看见三组折形楼。原渲染的连续阳台、墙色、窗格、内院花树和校外住宅都缺少实拍支撑。餐厅南侧的建筑与校图也有出入。'],
+ [10,'办公楼与图书馆','library-0','图书馆官网 · 城阳馆正面','有建筑正面照','上方是办公楼，底部是图书馆入口。双塔冠、竖窗和红砖墙参考了校方照片。上一版在广场边添加了整齐的黄色和粉色花带。'],
+ [21,'知音广场与怡心亭','drone6','学校官网 · 北岸航拍','有学校航拍','圆形广场、花架和湖边四角亭可以在航拍里找到。原渲染改变了树木密度，另加了成排花树。台阶、花池和亭子尺寸为估算。'],
+ [30,'西苑路','../../research/campus','校园平面图 · 左侧为西苑','没有街景可对照','校图能说明道路、公寓和餐厅的位置。上一版的行道树、花树、路灯和楼下街景都是推演，没有找到能验证这个角度的现场照片。'],
+ [16,'黑天鹅','', '无对应实拍','参考图里的创作元素','我把风格参考里的黑天鹅加进了虹子湖。没有找到资料证明这个场景在青农大出现过，轻量版里已经移除。']
+]
+const figure=(src,label)=>'<figure><figcaption>'+label+'</figcaption><a href="'+src+'" target="_blank"><img src="'+src+'" alt="'+label+'"></a></figure>'
+document.querySelector('main').innerHTML=items.map(([id,t,f,cap,type,desc])=>'<section>'+figure('spring/'+id+'.jpg','原渲染 · '+id)+(f?figure('refs/'+f+'.jpg',cap):'<figure><figcaption>公开资料</figcaption><div class="empty">没有可核实的校园实拍</div></figure>')+'<article><span>'+type+'</span><h2>'+t+'</h2><p>'+desc+'</p></article></section>').join('')
+</script></html>

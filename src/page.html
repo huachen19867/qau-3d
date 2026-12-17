@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>青岛农业大学 · 城阳校区 | 三维校园</title>
+<style>
+:root{--ink:#153f38;--leaf:#12664f;--glass:#ffffffdb}*{box-sizing:border-box}body{margin:0;background:#f4f3eb;color:var(--ink);overflow:hidden;user-select:none;font:14px "Microsoft YaHei",sans-serif}#world{display:block;position:fixed;inset:0;touch-action:none;cursor:grab}#world:active{cursor:grabbing}header{position:fixed;left:3.1vw;top:4.4vh;pointer-events:none}h1{font:700 clamp(25px,2.34vw,45px) "STKaiti","KaiTi","Songti SC",serif;letter-spacing:.075em;margin:0 0 5px}header small{display:block;letter-spacing:.13em;font:500 clamp(8px,.72vw,13px) Georgia;letter-spacing:.089em;text-transform:uppercase}header section{display:flex;gap:12px;align-items:center;margin-top:15px;font-size:12px;letter-spacing:.22em}header b{display:block;width:34px;height:2px;background:#ae854a}
+button{border:0;font:inherit;cursor:pointer;color:inherit;display:flex;align-items:center;justify-content:center;gap:7px;transition:.23s;background:transparent;white-space:nowrap;padding:0}button:hover{background:#daeadf}button.on,nav button.on{color:white;background:var(--leaf)}button:focus-visible{outline:2px solid #bb9959}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+aside button.on{background:#12664f;color:white}.glass{box-shadow:0 6px 30px #28433414,0 1px 3px #213e2a11;border:1px solid #ffffffb3;background:var(--glass);backdrop-filter:blur(17px)}
+nav{position:fixed;bottom:5.4vh;left:50%;transform:translateX(-50%);border-radius:40px;padding:6px;display:flex;max-width:92vw;overflow:auto;scrollbar-width:none}nav button.on{background:#12664f;color:#fff}nav button{padding:13px clamp(11px,1.22vw,24px);border-radius:32px;font-size:14px;font-weight:500;letter-spacing:.05em}
+aside{position:fixed;top:4.6vh;right:3vw;display:flex;gap:10px}aside button{font-size:13px;border-radius:24px;height:42px;padding:0 16px}aside svg{width:17px;height:17px}
+#tools{position:fixed;right:3vw;top:46%;display:grid;gap:12px;justify-items:center}#tools section{padding:4px;border-radius:24px}#tools button{width:40px;height:42px;border-radius:24px}#north{display:grid;place-items:center;color:#214b44;font:13px Georgia;font-weight:bold;gap:4px;text-shadow:0 0 6px #fff}#north svg{height:32px;width:32px;stroke-width:0;filter:drop-shadow(0 1px 2px #26483533)}
+footer{position:fixed;bottom:15px;width:100%;display:flex;justify-content:space-between;padding:0 3%;font:11px "Microsoft YaHei",sans-serif;letter-spacing:.05em;color:#58726c;pointer-events:none;text-shadow:0 1px 5px white}footer a{pointer-events:auto;color:inherit;text-decoration:none}
+#labels{position:fixed;inset:0;pointer-events:none}#labels button{position:absolute;pointer-events:auto;padding:6px 11px 6px 9px;font-size:12px;color:#164f41;letter-spacing:.05em;background:#fffffff2;box-shadow:0 2px 12px #1b373431;border-radius:5px;transform:translate(-50%,-100%);transition:background .2s}#labels button:hover{background:#dfefe1}#labels button:after{content:"";position:absolute;top:100%;width:1px;height:17px;background:white;box-shadow:0 1px 3px #2337}#labels button:before{content:"";height:6px;width:6px;border-radius:50%;background:#47846c}
+body.clean .ui{display:none!important}#status{position:fixed;inset:45% 4% auto;pointer-events:none;text-align:center;font-size:15px;letter-spacing:.15em}body.near header{padding:14px 19px;background:#fffef3e0;border-radius:13px}body.near h1{font-size:25px}body.near header small{font-size:8px}body.near header section{margin-top:8px}
+@media(max-width:850px){nav{bottom:40px}nav button{font-size:12px;padding:12px 14px}footer{font-size:9px}aside{gap:5px}aside button{height:38px;width:38px;padding:0}aside span{display:none}#tools{right:12px;top:auto;bottom:112px}#tools button{width:32px;height:34px}header{left:20px;top:25px}aside{top:24px}header section{margin-top:10px;font-size:10px}footer span{display:none}footer{justify-content:center}.near header{display:none}}
+</style></head><body>
+<canvas id="world"></canvas>
+<div class="ui" id="labels" hidden></div>
+<header class="ui"><h1>青岛农业大学</h1><small>Qingdao Agricultural University</small><section><b></b>城阳校区 <span>东苑 · 西苑</span></section></header>
+<aside class="ui">
+<button id="pins" class="glass" title="地标名称"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>地标</span></button>
+<button id="sun" class="glass" title="切换日光与夕照"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>夕照</span></button>
+<button id="hide" class="glass" title="隐藏界面，单击恢复"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M3 15v6h6"/></svg><span>净览</span></button>
+</aside>
+<div id="tools" class="ui"><button id="north" title="朝北俯瞰">N<svg viewBox="0 0 32 32"><path fill="#135c47" d="M16 0 25 30 16 24Z"/><path fill="white" d="M16 0 7 30 16 24Z"/></svg></button>
+<section class="glass"><button id="in" title="放大"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><button id="out" title="缩小"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button>
+<button id="home" title="全校总览"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-6v-6h-4v6H4ZM2 12l10-9 10 9"/></svg></button></section></div>
+<nav class="glass ui"></nav>
+<footer class="ui"><span>拖动旋转　·　滚轮缩放　·　右键平移　·　双击定位</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">概念复原　/　校方平面图　·　© OpenStreetMap contributors</a></footer>
+<div id="status">正在构建三维校园</div>
+<script>/* script */</script></body></html>

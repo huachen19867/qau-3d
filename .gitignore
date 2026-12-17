@@ -1,0 +1,43 @@
+# Node & Python caches
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Heavy binary scenes, rendered media, audio, caches & archives (reproducible via scripts)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.bin
+*.exr
+*.hdr
+*.zip
+*.tgz
+*.lnk
+*.ttf
+*.otf
+
+# Large build/render caches & bundled standalone single-file HTMLs (>5MB)
+blender/cache/
+blender/film/cache/
+blender/film/publish/
+blender/aerial_v2/frames/
+blender/aerial_v2/out/
+blender/hero_cycles/assets/
+blender/hero_cycles/frames/
+blender/hero_cycles/out/
+blender/tools/package/
+blender/refs/
+blender/renders/
+blender/spring/
+blender/交付/青农大城阳.html
+blender/交付/仅看成图与实拍.html
+blender/青农大-*.html
+青岛农业大学.html
+research/campus.jpg
+research/plan.png
+research/osmmap.xml

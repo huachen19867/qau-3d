@@ -1,0 +1,34 @@
+Blender 4.5.12 LTS (hash 84afd5f785f7 built 2026-07-21 01:33:53)
+Read blend: "D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\青农大-实景航拍.blend"
+帧:115 内存:637.57M (峰值 691.19M) | 时间:02:16.66 | Rendering 1 / 12 samples
+帧:115 内存:637.45M (峰值 691.19M) | 时间:02:17.68 | Rendering 12 / 12 samples
+帧:115 内存:516.94M (峰值 691.19M) | 时间:02:17.89 | 合成处理
+Saved: 'D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\lookdev\still_01_gate_morning.part.jpg'
+Time: 02:18.73 (Saving: 00:00.12)
+
+FRAME 115 南门中轴 138.914853700001
+帧:250 内存:668.42M (峰值 688.40M) | 时间:00:02.16 | Rendering 1 / 12 samples
+帧:250 内存:668.32M (峰值 688.40M) | 时间:00:03.16 | Rendering 12 / 12 samples
+帧:250 内存:516.45M (峰值 707.87M) | 时间:00:03.35 | 合成处理
+Saved: 'D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\lookdev\still_02_bridge_lake.part.jpg'
+Time: 00:04.03 (Saving: 00:00.03)
+
+FRAME 250 毓秀桥 4.217144599999301
+帧:580 内存:658.44M (峰值 678.45M) | 时间:00:01.35 | Rendering 1 / 12 samples
+帧:580 内存:658.35M (峰值 678.45M) | 时间:00:02.33 | Rendering 12 / 12 samples
+帧:580 内存:516.46M (峰值 697.90M) | 时间:00:02.51 | 合成处理
+Saved: 'D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\lookdev\still_03_aerial_campus.part.jpg'
+Time: 00:03.22 (Saving: 00:00.03)
+
+FRAME 580 体育场 3.408836500000689
+帧:1100 内存:658.45M (峰值 678.46M) | 时间:00:01.35 | Rendering 1 / 12 samples
+帧:1100 内存:658.35M (峰值 678.46M) | 时间:00:02.22 | Rendering 12 / 12 samples
+帧:1100 内存:516.46M (峰值 697.90M) | 时间:00:02.38 | 合成处理
+Saved: 'D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\lookdev\still_04_sunset_beacon.part.jpg'
+Time: 00:03.07 (Saving: 00:00.03)
+
+FRAME 1100 落日 3.2535360000001674
+Projected hours incl. sampled startup: 13.731150656666774
+
+Blender quit
+Error: Not freed memory blocks: 1, total unfreed memory 0.000023 MB

@@ -1,0 +1,10 @@
+Blender 4.5.12 LTS (hash 84afd5f785f7 built 2026-07-21 01:33:53)
+Read blend: "D:\AI\Codex\Zaqizaba\qau-3d\blender\交付\青农大城阳.blend"
+帧:23 内存:452.73M (峰值 505.55M) | 时间:00:54.53 | Rendering 1 / 8 samples
+帧:23 内存:452.73M (峰值 505.55M) | 时间:00:54.87 | Rendering 8 / 8 samples
+Saved: 'D:\AI\Codex\Zaqizaba\qau-3d\blender\aerial_v2\bench_BLENDER_EEVEE_NEXT.jpg'
+Time: 00:55.15 (Saving: 00:00.14)
+
+BENCH BLENDER_EEVEE_NEXT 0 55.31079749999935
+
+Blender quit

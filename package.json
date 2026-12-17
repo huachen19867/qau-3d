@@ -1,0 +1,18 @@
+{
+  "name": "qau-3d",
+  "version": "1.0.0",
+  "description": "青岛农业大学城阳校区三维沙盘",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs home 0 1 2 3 4 5 6 7 8"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
